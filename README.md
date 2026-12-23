@@ -68,8 +68,9 @@ TigoBotItem/
 - **Lưu ý thư mục:** Giải nén nguyên vẹn toàn bộ thư mục vào một đường dẫn cố định (ví dụ `C:\TigoBotItem`); không chạy trực tiếp trong file nén và không tách rời `AutoManager.exe`, `Bot.exe`, `Guna.UI2.dll` hoặc `Bot_Data/`.
 
 ### Cài đặt mới &amp; Cập nhật
-1. Tải gói phát hành mới nhất hoặc giải nén trực tiếp bản ZIP từ repository.
-2. Mở **`AutoManager.exe`** để khởi chạy bảng điều khiển (hoặc mở **`Update.exe`** để tự kiểm tra, tải và cập nhật bản mới mà không làm mất `Data/`).
+1. Truy cập mục [**Releases**](https://github.com/nhannguyen2005/botitem/releases) trên repository và tải tệp **`Setup.exe`** mới nhất (hoặc dùng **Code → Download ZIP** và giải nén toàn bộ).
+2. Chạy **`Setup.exe`** để tự động cài đặt hoàn chỉnh bộ công cụ, sau đó mở **`AutoManager.exe`**.
+3. Khi có bản vá hoặc tính năng mới, mở **`Update.exe`** trong thư mục cài đặt để tự kiểm tra, tải và cập nhật mà không làm mất thư mục `Data/`.
 
 ### Kích hoạt bản quyền lần đầu
 1. Ở lần chạy đầu tiên, hộp thoại **Kích hoạt bản quyền** sẽ hiển thị **Mã máy** dạng `TGS-XXXXXXXX`.
